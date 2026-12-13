@@ -1,5 +1,6 @@
 # PD Hub
 
+* DEMO: https://youtu.be/gx0iC2kB-l0
 PD Hub is a privacy-aware, for pseudonymous data products. It includes a Next.js buyer dashboard, a Python miner index and matching service, a Python validator scoring service, seed data, tests, and mock network status.
 
 ## Local development
