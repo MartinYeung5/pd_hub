@@ -2,6 +2,10 @@
 
 * DEMO (Youtube - 2 mins): https://youtu.be/gx0iC2kB-l0
 
+* ScreenCap 1
+![alt text](https://github.com/MartinYeung5/pd_hub/blob/main/image/image1.png)
+
+* ScrennCap 2
 ![alt text](https://github.com/MartinYeung5/pd_hub/blob/main/image/image1.png)
 
 * PD Hub is a privacy-aware, for pseudonymous data products. It includes a Next.js buyer dashboard, a Python miner index and matching service, a Python validator scoring service, seed data, tests, and mock network status.
