@@ -1,0 +1,4 @@
+[
+  {"pseudonym_id":"sample_0001","region":"HK","age_band":"25-34","categories":["commerce","media"],"features":{"activity":0.8,"diversity":0.7,"frequency":0.6,"recency":0.9},"updated_at":"2026-12-01T00:00:00Z","consent":true,"quality_claim":0.9},
+  {"pseudonym_id":"sample_0002","region":"SG","age_band":"18-24","categories":["education","media"],"features":{"activity":0.6,"diversity":0.8,"frequency":0.5,"recency":0.8},"updated_at":"2026-11-25T00:00:00Z","consent":true,"quality_claim":0.85}
+]

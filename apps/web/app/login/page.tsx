@@ -1,0 +1,1 @@
+import {LoginForm} from "@/components/LoginForm";export default function Page(){return <main><h1>Buyer sign in</h1><p>Local development uses the credentials configured in <code>.env</code>. Production should replace this demo provider with an OIDC service.</p><LoginForm/></main>}

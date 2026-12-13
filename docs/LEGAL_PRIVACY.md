@@ -1,0 +1,7 @@
+# Legal and Privacy Caveats
+
+This document is operational guidance, not legal advice. Pseudonymized vectors can remain personal data and may permit linkage or inference. Consent alone may not satisfy every legal basis, purpose limitation, employment/consumer protection, cross-border transfer, data-broker, biometric, health, children's-data, or research requirement.
+
+Before using real data, obtain qualified advice for every operating and user jurisdiction. Document controller/processor roles, lawful basis, buyer purpose, consent withdrawal, provenance, data-subject rights, retention/deletion, international transfers, vendor contracts, tax/token treatment, sanctions/AML exposure, marketplace terms, and breach notification. Prohibit re-identification and onward sale contractually, but do not treat contracts as a technical safeguard.
+
+Required safeguards include minimization, local transformation where possible, sensitive-category exclusion by default, aggregation thresholds, differential privacy where suitable, purpose-bound access, auditable consent receipts, expiry, deletion propagation, buyer vetting, output review, independent re-identification testing, and a kill switch. Do not recruit real seed participants until ethics/legal review and plain-language notices are approved. Do not call a dataset anonymous unless a documented jurisdiction-specific assessment supports that claim.

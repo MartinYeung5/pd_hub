@@ -1,0 +1,5 @@
+generator client { provider = "prisma-client-js" }
+datasource db { provider = "sqlite"; url = env("DATABASE_URL") }
+model Product { id String @id @default(cuid()); pseudonymId String @unique; title String; category String; region String; ageBand String; updatedAt DateTime @updatedAt; qualityScore Float; description String; orders Order[] }
+model Order { id String @id @default(cuid()); buyerEmail String; region String; ageBand String; category String; quantity Int; minQuality Float; status String @default("PENDING"); createdAt DateTime @default(now()); products Product[]; ratings Rating[] }
+model Rating { id String @id @default(cuid()); orderId String; order Order @relation(fields:[orderId],references:[id],onDelete:Cascade); buyerEmail String; score Int; comment String?; createdAt DateTime @default(now()); @@unique([orderId,buyerEmail]) }

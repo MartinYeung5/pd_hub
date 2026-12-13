@@ -1,0 +1,4 @@
+[
+  {"ratingId":"syn-rating-001","orderId":"syn-order-001","productId":"syn-prod-001","score":4,"reasonCode":"complete-and-current","createdAt":"2026-12-06T00:00:00Z"},
+  {"ratingId":"syn-rating-002","orderId":"syn-order-002","productId":"syn-prod-002","score":5,"reasonCode":"schema-conformant","createdAt":"2026-12-06T00:00:00Z"}
+]

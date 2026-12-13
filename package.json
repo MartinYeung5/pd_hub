@@ -1,0 +1,1 @@
+{"name":"pd-hub","private":true,"workspaces":["apps/web","packages/subnet-api"],"scripts":{"build":"npm run build -w @pd-hub/subnet-api && npm run build -w @pd-hub/web","test":"npm test -w @pd-hub/web"}}

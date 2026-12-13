@@ -1,0 +1,4 @@
+[
+  {"orderId":"syn-order-001","category":"mobility-patterns","region":"APAC-SYNTHETIC","ageBand":"25-34","quantity":1,"minimumQuality":0.8,"status":"fixture"},
+  {"orderId":"syn-order-002","category":"purchase-preferences","region":"EU-SYNTHETIC","ageBand":"35-44","quantity":1,"minimumQuality":0.8,"status":"fixture"}
+]

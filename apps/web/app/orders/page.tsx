@@ -1,0 +1,1 @@
+import {OrderForm} from "@/components/OrderForm";export default function Page(){return <main><h1>New buyer order</h1><p>Authentication is required. Exact matching is used by the local fallback.</p><OrderForm/></main>}

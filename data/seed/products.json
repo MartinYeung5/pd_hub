@@ -1,0 +1,5 @@
+[
+  {"productId":"syn-prod-001","pseudonymId":"syn-subject-a1","category":"mobility-patterns","region":"APAC-SYNTHETIC","ageBand":"25-34","updatedAt":"2026-12-01T00:00:00Z","qualityScore":0.91,"featureVector":[0.12,0.73,0.44],"consentScope":"research-demo-only"},
+  {"productId":"syn-prod-002","pseudonymId":"syn-subject-b2","category":"purchase-preferences","region":"EU-SYNTHETIC","ageBand":"35-44","updatedAt":"2026-11-28T00:00:00Z","qualityScore":0.84,"featureVector":[0.61,0.22,0.58],"consentScope":"research-demo-only"},
+  {"productId":"syn-prod-003","pseudonymId":"syn-subject-c3","category":"wellness-routines","region":"NA-SYNTHETIC","ageBand":"18-24","updatedAt":"2026-12-05T00:00:00Z","qualityScore":0.88,"featureVector":[0.35,0.49,0.81],"consentScope":"research-demo-only"}
+]

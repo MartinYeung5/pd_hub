@@ -1,0 +1,29 @@
+name: operations
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: operations-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: pnpm ops:doctor
+      - run: pnpm seed:validate
+      - name: Validate Compose syntax
+        run: docker compose config --quiet
+      - name: Reject obvious committed private material
+        run: |
+          ! find . -type f \( -iname '*.pem' -o -iname '*.key' -o -iname '*mnemonic*' -o -iname '*coldkey*' -o -iname '*hotkey*' \) -print -quit | grep .
